@@ -1,6 +1,5 @@
-import React from 'react'
 import { useAppSelector, useAppDispatch } from '../../hooks'
-import { decrement, increment } from './counterSlice'
+import { decrement, increment, reset } from './counterSlice'
 
 export function Counter() {
   // The `state` arg is correctly typed as `RootState` already
@@ -24,12 +23,12 @@ export function Counter() {
           Decrement
         </button>
 
-         {/* <button
-          aria-label="Decrement value"
+        <button
+          aria-label="Reset value"
           onClick={() => dispatch(reset())}
         >
           Reset
-        </button> */}
+        </button>
       </div>
     </div>
   )
